@@ -1,7 +1,5 @@
 # CoinTrace — Bitcoin Transaction Pattern Clustering
 
-> Live demo: [cointrace-tau.vercel.app](https://cointrace-tau.vercel.app)
-
 CoinTrace is a full-stack, explainable behavioral analysis demo for Bitcoin transaction CSV data. It derives wallet-level features, groups addresses with unsupervised models, visualizes transaction relationships, detects statistical outliers, and exports reports. It does **not** resolve wallet identities or infer wrongdoing.
 
 > **Dataset note:** the included `datasets/sample_transactions.csv` is synthetic demonstration data, not real Bitcoin blockchain activity. Uploaded data is processed in memory for the current backend process and is not persisted.
